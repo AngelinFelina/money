@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-bg: #12172A;
+  --color-bg-surface: #1A2035;
+  --color-bg-elevated: #222942;
+  --color-bg-border: #2E3654;
+  --color-bg-subtle: #161B30;
+
+  --color-gold: #C9A227;
+  --color-gold-hover: #E4C766;
+  --color-gold-muted: #8A7120;
+
+  --color-positive: #3FA796;
+  --color-positive-hover: #52C2B0;
+
+  --color-marketplace: #8B78C9;
+  --color-marketplace-hover: #A493DF;
+
+  --color-risk: #B23A48;
+  --color-risk-hover: #CD4C5B;
+
+  --color-slate-primary: #EDEAE0;
+  --color-slate-secondary: #9EA3C4;
+  --color-slate-muted: #636985;
+
+  /* Font Families */
+  --font-family-heading: 'Fraunces', Georgia, serif;
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+/* ── BASE STYLES ────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #12172A;
+  color: #EDEAE0;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+/* ── CUSTOM UTILITY CLASSES ────────────────────────── */
+.font-heading {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-mono-data {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+/* ── SCROLLBAR ─────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #12172A;
+}
+::-webkit-scrollbar-thumb {
+  background: #2E3654;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A227;
+}
+
+/* ── SURFACES ──────────────────────────────────────── */
+.ledger-surface {
+  background-color: #1A2035;
+  border: 1px solid #2E3654;
+}
+
+.ledger-surface-hover:hover {
+  border-color: #C9A227;
+}
+
+.ledger-hairline-bottom {
+  border-bottom: 1px solid #2E3654;
+}
+
+/* ── BADGES ────────────────────────────────────────── */
+.badge-gold {
+  background: rgba(201, 162, 39, 0.12);
+  color: #C9A227;
+  border: 1px solid rgba(201, 162, 39, 0.3);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.badge-positive {
+  background: rgba(63, 167, 150, 0.12);
+  color: #3FA796;
+  border: 1px solid rgba(63, 167, 150, 0.3);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.badge-marketplace {
+  background: rgba(139, 120, 201, 0.12);
+  color: #8B78C9;
+  border: 1px solid rgba(139, 120, 201, 0.3);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.badge-risk {
+  background: rgba(178, 58, 72, 0.12);
+  color: #B23A48;
+  border: 1px solid rgba(178, 58, 72, 0.3);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ── TRANSITIONS ───────────────────────────────────── */
+button, a {
+  transition: all 0.15s ease;
+}
+
+/* ── SELECTION ─────────────────────────────────────── */
+::selection {
+  background: #C9A227;
+  color: #12172A;
+}
